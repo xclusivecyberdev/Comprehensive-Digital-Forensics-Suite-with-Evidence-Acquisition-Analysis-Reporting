@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  forensics-suite:
+    build: .
+    container_name: forensics-suite
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./data:/data
+      - ./evidence:/evidence:ro  # Mount evidence read-only
+    environment:
+      - SECRET_KEY=change-this-secret-key-in-production
+      - FLASK_ENV=production
+    restart: unless-stopped
+
+  # Optional: Add database service
+  # postgres:
+  #   image: postgres:15
+  #   environment:
+  #     POSTGRES_DB: forensics
+  #     POSTGRES_USER: forensics
+  #     POSTGRES_PASSWORD: secure_password
+  #   volumes:
+  #     - postgres_data:/var/lib/postgresql/data
+
+# volumes:
+#   postgres_data:

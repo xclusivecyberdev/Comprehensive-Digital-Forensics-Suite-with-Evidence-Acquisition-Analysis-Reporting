@@ -1,0 +1,51 @@
+# Core Dependencies
+Flask==3.0.0
+Werkzeug==3.0.1
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.2
+
+# Forensics Libraries
+pytsk3==20231007  # The Sleuth Kit Python bindings
+# libewf-python  # E01 format support (requires libewf)
+# pyaff4  # AFF4 format support
+
+# Memory Forensics
+# volatility3  # Memory forensics framework (install separately)
+yara-python==4.3.1  # YARA malware scanner
+
+# Report Generation
+reportlab==4.0.7  # PDF generation
+weasyprint==60.1  # HTML to PDF conversion (alternative)
+jinja2==3.1.2  # Template engine
+
+# Database
+sqlite3  # Built-in
+
+# Cryptography & Hashing
+# hashlib  # Built-in
+pycryptodome==3.19.0  # Additional crypto support
+
+# File Format Parsers
+python-registry==1.3.1  # Windows Registry parsing
+python-evtx==0.7.4  # Windows Event Log parsing
+
+# Utilities
+tqdm==4.66.1  # Progress bars
+colorama==0.4.6  # Colored terminal output
+click==8.1.7  # CLI framework
+
+# Web Interface
+gunicorn==21.2.0  # WSGI server for production
+
+# Development
+pytest==7.4.3
+pytest-cov==4.1.0
+black==23.12.1
+flake8==6.1.0
+
+# Optional: Advanced Features
+# pytsk3-python  # Advanced filesystem support
+# rekall  # Memory forensics
+# plaso  # Super timeline tool
